@@ -27,15 +27,15 @@ The local URL is available only on your computer. A deployed copy needs a host t
 
 This repository contains code only. It does not include the original hosted task list, notes, database, passwords, or device backups. A new deployment starts with an empty shared board. The Git copy deliberately has no access check, so every visitor to that deployment can add, edit, and delete tasks.
 
-## Put it on GitHub
+## GitHub repository
 
-This folder is already a local Git repository on the `main` branch. Create an empty **public** repository on GitHub. Leave GitHub's **Add a README file**, **Add .gitignore**, and **Choose a license** options unchecked, since this folder already contains the project files. Then run these commands in this folder:
+The code is in the [Daylight Task Tracker GitHub repository](https://github.com/DSK150803/Daylight-Task-Tracker) on the `main` branch. To publish future code changes, run these commands in this folder:
 
 ```sh
 git add .
-git commit -m "Add Daylight Task Tracker"
-git remote add origin https://github.com/DSK150803/Daylight-Task-Tracker.git
-git push -u origin main
+git status
+git commit -m "Update Daylight Task Tracker"
+git push
 ```
 
-The `.gitignore` excludes dependencies, builds, local database files, and backup data. Check `git status` before each push.
+The `.gitignore` excludes dependencies, generated output, local database files, and backup data. Check `git status` before each push.
